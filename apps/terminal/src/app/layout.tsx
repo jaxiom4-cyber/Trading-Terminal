@@ -26,8 +26,11 @@ export default function RootLayout({
       <body className="flex flex-col h-screen overflow-hidden bg-[var(--color-bg)]">
         <ThemeProvider>
           <MarketDataProvider />
-          <StatusBar />
-          <TopTicker />
+          {/* Status bar and ticker hidden on mobile — no space for them */}
+          <div className="hidden md:contents">
+            <StatusBar />
+            <TopTicker />
+          </div>
           <main className="flex-1 overflow-hidden">{children}</main>
         </ThemeProvider>
       </body>
