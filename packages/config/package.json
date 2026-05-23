@@ -1,0 +1,24 @@
+{
+  "name": "@trading/config",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./eslint": "./eslint.js",
+    "./tailwind": "./tailwind.js",
+    "./tsconfig": "./tsconfig.json"
+  },
+  "scripts": {
+    "lint": "echo 'No lint for config package'"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5",
+    "eslint": "^8.57.0",
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "eslint-config-next": "^14.2.0",
+    "tailwindcss": "^3.4.0"
+  }
+}

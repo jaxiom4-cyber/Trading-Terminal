@@ -1,0 +1,141 @@
+/**
+ * Design tokens — professional dark palette (default) + light override.
+ * Import once at the app root; all UI components reference these variables.
+ * Light mode is activated by adding the class "light" to <html>.
+ *
+ * Aesthetic target: Bloomberg / FT terminal — calm, readable, trustworthy.
+ * Warmer blacks, muted greens/reds, off-white text, minimal flash.
+ */
+
+:root {
+  /* ── Background layers — warm dark, not cold blue-black ── */
+  --color-bg:           #0d0d0d;
+  --color-surface:      #141414;
+  --color-surface-2:    #191919;
+  --color-surface-3:    #202020;
+
+  /* ── Borders — subtle warm grey ── */
+  --color-border:       #252525;
+  --color-border-light: #303030;
+
+  /* ── Text — off-white primary, not pure white ── */
+  --color-text-primary:   #e8e8e4;
+  --color-text-secondary: #9a9a95;
+  --color-text-muted:     #6a6a65;
+  --color-text-inverse:   #0d0d0d;
+
+  /* ── Accent — softer blue ── */
+  --color-accent:         #5b8def;
+  --color-accent-hover:   #4a7de0;
+  --color-accent-subtle:  #1c2d4d;
+
+  /* ── Semantic — muted, professional, not neon ── */
+  --color-positive:       #4caf7d;
+  --color-positive-muted: #162c21;
+  --color-negative:       #e05c5c;
+  --color-negative-muted: #2e1818;
+  --color-warning:        #d4a44c;
+  --color-warning-muted:  #2e2010;
+  --color-neutral:        #6a6a65;
+  --color-neutral-muted:  #252525;
+
+  /* ── Price flash — very subtle; text colour change is the main signal ── */
+  --color-flash-up:   rgba(76, 175, 125, 0.10);
+  --color-flash-down: rgba(224, 92, 92, 0.10);
+
+  /* ── Chart-specific ── */
+  --color-chart-up:        #4caf7d;
+  --color-chart-down:      #e05c5c;
+  --color-chart-grid:      #1e1e1e;
+  --color-chart-text:      #6a6a65;
+  --color-chart-scale:     #252525;
+  --color-chart-vol-up:    rgba(76, 175, 125, 0.40);
+  --color-chart-vol-down:  rgba(224, 92, 92, 0.40);
+
+  /* ── Order book depth bars — very faint tint ── */
+  --color-ob-bid-depth:    rgba(76, 175, 125, 0.05);
+  --color-ob-ask-depth:    rgba(224, 92, 92, 0.05);
+
+  /* ── Typography ── */
+  --font-mono: "JetBrains Mono", "Fira Code", "Cascadia Code", ui-monospace, monospace;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  /* ── Spacing scale ── */
+  --spacing-px: 1px;
+  --spacing-0-5: 0.125rem;
+  --spacing-1: 0.25rem;
+  --spacing-2: 0.5rem;
+  --spacing-3: 0.75rem;
+  --spacing-4: 1rem;
+  --spacing-6: 1.5rem;
+  --spacing-8: 2rem;
+
+  /* ── Radius ── */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+
+  /* ── Transitions ── */
+  --transition-price: 400ms ease-out;
+  --transition-fast:  100ms ease-out;
+  --transition-base:  200ms ease-out;
+
+  /* ── Z-index ── */
+  --z-base:    0;
+  --z-overlay: 100;
+  --z-modal:   200;
+  --z-toast:   300;
+}
+
+/* ── Light mode overrides ────────────────────────────────────────────────────
+   Bloomberg-inspired professional light terminal palette.
+   ─────────────────────────────────────────────────────────────────────────── */
+html.light {
+  /* ── Background layers ── */
+  --color-bg:           #f4f4f0;
+  --color-surface:      #ffffff;
+  --color-surface-2:    #f8f8f6;
+  --color-surface-3:    #f0f0ec;
+
+  /* ── Borders ── */
+  --color-border:       #e2e2e0;
+  --color-border-light: #d0d0cc;
+
+  /* ── Text ── */
+  --color-text-primary:   #0d0d0d;
+  --color-text-secondary: #666660;
+  --color-text-muted:     #999994;
+  --color-text-inverse:   #f4f4f0;
+
+  /* ── Accent ── */
+  --color-accent:         #1a56db;
+  --color-accent-hover:   #1546c2;
+  --color-accent-subtle:  #e8eefd;
+
+  /* ── Semantic ── */
+  --color-positive:       #0a7c3e;
+  --color-positive-muted: #d4f0e2;
+  --color-negative:       #c0392b;
+  --color-negative-muted: #fde8e6;
+  --color-warning:        #c57700;
+  --color-warning-muted:  #fdf3e0;
+  --color-neutral:        #888882;
+  --color-neutral-muted:  #e8e8e4;
+
+  /* ── Price flash ── */
+  --color-flash-up:   rgba(10, 124, 62, 0.08);
+  --color-flash-down: rgba(192, 57, 43, 0.08);
+
+  /* ── Chart-specific ── */
+  --color-chart-up:        #0a7c3e;
+  --color-chart-down:      #c0392b;
+  --color-chart-grid:      #e8e8e4;
+  --color-chart-text:      #666660;
+  --color-chart-scale:     #d0d0cc;
+  --color-chart-vol-up:    rgba(10, 124, 62, 0.40);
+  --color-chart-vol-down:  rgba(192, 57, 43, 0.40);
+
+  /* ── Order book depth bars ── */
+  --color-ob-bid-depth:    rgba(10, 124, 62, 0.08);
+  --color-ob-ask-depth:    rgba(192, 57, 43, 0.08);
+}
